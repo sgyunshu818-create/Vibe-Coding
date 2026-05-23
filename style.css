@@ -53,6 +53,12 @@ h2 {
     color: white;
     text-decoration: none;
     font-weight: bold;
+    transition: 0.2s ease;
+}
+
+.button:hover {
+    background: #6d28d9;
+    transform: scale(1.05);
 }
 
 .card {
@@ -61,6 +67,11 @@ h2 {
     border-radius: 24px;
     margin-bottom: 18px;
     box-shadow: 0 12px 30px rgba(80, 50, 120, 0.08);
+    transition: 0.2s ease;
+}
+
+.card-practice {
+    border-left: 5px solid #7c3aed;
 }
 
 li {
@@ -77,4 +88,9 @@ li {
     .card {
         padding: 24px;
     }
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 40px rgba(80, 50, 120, 0.14);
 }
